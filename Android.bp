@@ -1,16 +1,17 @@
 //
 // Automatically generated file. DO NOT MODIFY
 //
-
 soong_namespace {
     imports: [
         "vendor/nubia/sm8650-common",
         "hardware/qcom-caf/sm8650",
-    ],
+    
+        "vendor/qcom/opensource/commonsys-intf/display",],
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.ois.ois_dw9781_cerro_ov64b40",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -54,9 +55,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.ois.ois_dw9784_cerro_imx800",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -100,9 +102,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.ois.ois_dw9784_cerro_imx906",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -146,9 +149,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.ois.ois_dw9784_cerro_ov50e40",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -192,9 +196,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.eeprom.imx800_cerro",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -220,9 +225,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.eeprom.imx906_cerro",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -248,9 +254,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.eeprom.ov12d2q_cerro",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -276,9 +283,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.eeprom.ov50e40_cerro",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -304,9 +312,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.eeprom.ov64b40_cerro",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -332,9 +341,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.sensor.imx800_cerro",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -378,9 +388,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.sensor.imx906_cerro",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -424,9 +435,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.sensor.ov12d2q_cerro",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -451,9 +463,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.sensor.ov50e40_cerro",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -497,9 +510,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.sensor.ov64b40_cerro",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -543,9 +557,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.stats.aec",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -574,9 +589,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.stats.af",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -605,9 +621,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.node.aicud",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -635,9 +652,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.node.capturepostprocess",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -675,9 +693,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.node.capturereprocess",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -718,9 +737,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.node.capturescale",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -757,9 +777,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.node.mcxrealtimepostprocess",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -788,9 +809,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.node.rawsvq",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -819,9 +841,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.node.realtimepostprocess",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -853,9 +876,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.node.sat",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -884,9 +908,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.zte.node.satpostprocess",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -917,9 +942,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libcamxevainterface",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -968,9 +994,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.camx.chiiqutils",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1019,9 +1046,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.chiusecaseselector",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1067,9 +1095,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.afbrckt",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1115,9 +1144,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.anchorsync",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1163,9 +1193,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.demux",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1211,9 +1242,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.derivedoffline",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1260,9 +1292,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.fusion",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1308,9 +1341,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.generic",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1356,9 +1390,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.gs.sm8650",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1422,9 +1457,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.hdr",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1470,9 +1506,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.mcreprocrt",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1518,9 +1555,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.memcpy",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1566,9 +1604,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.metadataserializer",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1614,9 +1653,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.mfsr",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1662,9 +1702,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.ml",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1710,9 +1751,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.mux",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1758,9 +1800,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.qcfa",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1806,9 +1849,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.rawhdr",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1854,9 +1898,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.realtimeserializer",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1902,9 +1947,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.rt",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1950,9 +1996,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.rtmcx",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -1998,9 +2045,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.serializer",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2046,9 +2094,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.statsregeneration",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2094,9 +2143,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.stub",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2142,9 +2192,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.supres",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2190,9 +2241,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.feature2.swmf",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2238,9 +2290,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qualcomm.mcx.distortionmapper",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2286,9 +2339,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qualcomm.mcx.linearmapper",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2334,9 +2388,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qualcomm.mcx.nonlinearmapper",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2383,9 +2438,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qualcomm.mcx.policy.mfl",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2431,9 +2487,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.mcx.usecase.extension",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2479,9 +2536,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "camera.qcom.sm8650",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2535,9 +2593,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "camera.qcom",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2596,9 +2655,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.chi.offline",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2646,9 +2706,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "com.qti.chi.override",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2701,9 +2762,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "fingerprint.gf95xx.default",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2733,9 +2795,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "sensors.hal.tof",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2760,9 +2823,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libQnnHtpV75CalculatorStub",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2782,9 +2846,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libQnnJsonProfilingReader",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2806,9 +2871,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libVNSDenoise",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2829,9 +2895,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libVNSInterface",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2854,9 +2921,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libarcsoft_hp_detection",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2881,9 +2949,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libarcsoft_picselfie",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2906,9 +2975,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libarcsoft_qnnhtp",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2931,9 +3001,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libarcsoft_scbokeh_image",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2956,9 +3027,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libarcsoft_scbokeh_video",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -2981,9 +3053,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libarcsoft_superportrait",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3006,9 +3079,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libcamerapostproc",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3055,9 +3129,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libcamxarcskinbeautiful",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3088,9 +3163,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libcamxdepthbokeharc",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3119,9 +3195,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libcamxncsdatafactory",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3167,9 +3244,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libcamxremovefringer",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3197,9 +3275,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libcamxselfiebokeharc",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3227,9 +3306,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libcamxskytone",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3259,9 +3339,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libcamxsuperres",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3293,9 +3374,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libcamxwidelencalc",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3324,9 +3406,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libchifeature2",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3378,9 +3461,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libgf_hal",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3413,9 +3497,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "librmca",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3440,9 +3525,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libsky_cls_320",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3463,9 +3549,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libsky_seg_320",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3486,9 +3573,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libsky_seg_toning_320",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3514,9 +3602,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libsr_x1_272_272_12",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3537,9 +3626,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libsr_x2_272_272_12",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3560,9 +3650,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libsr_x4_272_272_12",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3583,9 +3674,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libtflite_model_depurple_544_544",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3606,9 +3698,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "libyuv_sr",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3633,9 +3726,10 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 cc_prebuilt_library_shared {
     name: "sensors.qsh",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     strip: {
         none: true,
@@ -3675,7 +3769,6 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 android_app_import {
     name: "NubiaCamera",
     owner: "nubia",
@@ -3686,7 +3779,6 @@ android_app_import {
     },
     privileged: true,
 }
-
 prebuilt_etc_xml {
     name: "android.hardware.secure_element.xml",
     owner: "nubia",
@@ -3695,9 +3787,10 @@ prebuilt_etc_xml {
     sub_dir: "vintf/manifest",
     soc_specific: true,
 }
-
 cc_prebuilt_binary {
     name: "android.hardware.secure_element-service-aidl",
+    // AOSPA cerro: check_elf allowlist misses namespaced CAF deps
+    check_elf_files: false,
     owner: "nubia",
     target: {
         android_arm64: {
